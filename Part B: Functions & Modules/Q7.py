@@ -2,12 +2,14 @@
 
 
 def max_number(N):
-    M = sorted(N)
-    length = len(M)
-    print(M[length - 1])
+    max_value = N[0]
+    for n in N:
+        if n > max_value:
+            max_value = n
+    return max_value
 
 N = [2, 7, 3, 8, 5]
 
-max_number(N)
+print(max_number(N))
 
 

@@ -5,9 +5,9 @@ class Car:
         self.brand = brand
         self.year = year
     def display(self):
-        print(f"Brand: {self.brand}, Model: {self.year}")
+        print(f"Brand: {self.brand}, Year: {self.year}")
 
-car1 = Car("Toyota", "Fortuner")
+car1 = Car("Toyota", "2025")
 
 car1.display()
         

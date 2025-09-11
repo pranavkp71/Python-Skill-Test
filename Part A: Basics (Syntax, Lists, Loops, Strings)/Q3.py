@@ -2,10 +2,13 @@
 
 sentence =  "programming is fun"
 
-v = "a", "e", "i", "o", "u"
+vowels = "aeiou"
+count = 0
 
 for i in sentence:
-    print(i)
+    if i in vowels:
+        count += 1
+
+print(f"Total vowels: {count}")
 
 
-.....

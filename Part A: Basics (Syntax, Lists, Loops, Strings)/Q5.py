@@ -2,8 +2,6 @@
 
 nums = [1, 2, 3, 2, 4, 1, 5]
 
-set = {}
+clear = set(nums)
 
-Set = nums.append(set)
-
-print(set)
+print(clear)

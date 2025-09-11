@@ -2,8 +2,11 @@
 
 class Reverse_without_slicing:
     def reverse(self, string):
+        result = ""
         lenght = len(string)
-        print(string[lenght-1])
+        for i in range(lenght -1, -1, -1):
+            result += string[i]
+        return result
 
 obj = Reverse_without_slicing()
-obj.reverse("Pranav")
+print(obj.reverse("Pranav"))

@@ -1,1 +1,5 @@
-AppleBananaCherryDateElderberry
+Apple
+Banana
+Cherry
+Date
+Elderberry

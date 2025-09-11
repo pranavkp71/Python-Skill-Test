@@ -2,6 +2,8 @@
 
 def read_file(filename):
     with open(filename, 'r') as file:
-        for item in file:
-            file.read(item)
+        for line in file:
+            print(line.strip())
 
+
+print(read_file("data.txt"))

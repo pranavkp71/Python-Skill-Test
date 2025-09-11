@@ -2,8 +2,9 @@
 
 try:
     N = int(input("Enter a number: "))
-    print(f"1/{N}")
-except ValueError:
+    reciprocal = 1 / N
+    print(f"The reciproca of {N} is {reciprocal}")
+except ZeroDivisionError:
     print("Error: Cannot divide by zero.")
 except ValueError:
     print("Error: Invalid input. Please enter an integer.")
