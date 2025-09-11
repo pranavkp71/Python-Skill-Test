@@ -7,5 +7,3 @@ class Reverse_without_slicing:
 
 obj = Reverse_without_slicing()
 obj.reverse("Pranav")
-
-....
